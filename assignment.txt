@@ -1,0 +1,110 @@
+1. Frontend, Backend, and Full-Stack Development
+Frontend development involves everything users see and interact with directly in a web application, such as the layout, design, and user experience elements (HTML, CSS, JavaScript frameworks like React or Angular). Example: Instagram's interactive interface is built using frontend tools like React. Backend development powers the logic, database connections, authentication, and integrations working behind the scenes using languages like Node.js, Java, or Python. Example: When logging in to a site (e.g., freeCodeCamp), the backend processes credentials and returns user data. Full-stack developers work across both domains, building entire applications—from the interface to server, database, and APIs. Example: A full-stack developer working on an e-commerce site handles the user-facing shopping cart and the server-side order processing.​
+
+2. Client-Server Model Diagram
+The client-server model is a system design where clients (such as browsers) send requests to a central server, which responds with data or services. Here's a simple diagram:
+
+text
+[Client (Browser/App)]  <--HTTP Request--  [Server (Web Server)]
+         |                                   |
+         '--Response (HTML, data, files)---->'
+Clients request resources, and servers respond, often by sending web pages, data, or images.​
+
+3. Browser Requests and Displays Web Page
+When you enter a URL, the browser:
+
+Contacts a DNS server to resolve the domain to an IP address.
+
+Sends an HTTP/HTTPS request to the web server.
+
+The web server sends back files (HTML, CSS, JS, images).
+
+The browser processes HTML (DOM), CSS (styling), and JavaScript (interactivity) to display the web page.​
+
+4. Tools Required to Set Up Web Development Environment
+Common tools:
+
+Code Editor: VS Code (for writing and editing code).​
+
+Version Control: Git (for tracking code changes).
+
+Browser: Chrome, Firefox, or Edge (for testing and debugging).​
+
+Package Manager: npm or Yarn (for handling project dependencies).
+
+Frameworks/Libraries: React, Angular, Vue (frontend); Node.js, Django (backend).​
+
+DevOps Tools: Docker, Jenkins, etc. (for building and deploying apps).​
+
+Each tool helps streamline development, manage code, and improve efficiency.​
+
+5. What is a Web Server? Examples
+A web server is software or hardware that stores, processes, and delivers web content (HTML, images, videos) over HTTP/HTTPS protocols. When a browser sends a request, the web server responds with the required resources. Common web servers:​
+
+Apache HTTP Server
+
+Nginx
+
+Microsoft IIS
+
+LiteSpeed
+
+Caddy​
+
+6. Roles in a Project
+Frontend Developer: Builds the user interface and user experience (UI/UX) using HTML, CSS, and JavaScript frameworks; focuses on responsiveness and aesthetics.​
+
+Backend Developer: Implements server-side logic, APIs, and database integration; handles authentication and data management.​
+
+Database Administrator: Ensures database performance, security, backups, and optimizations; handles migrations and troubleshooting.​
+
+7. Install VS Code & Configure for HTML, CSS, JS
+To configure VS Code:
+
+Download and install from official site.
+
+Install extensions like "HTML Snippets", "Prettier – Code formatter", and "Live Server" for HTML/CSS/JS.​​
+
+Create a new folder and open it in VS Code.
+
+Write sample HTML/JS/CSS files and run using "Live Server" for real-time preview.
+
+8. Static vs. Dynamic Websites
+Static Websites	Dynamic Websites
+Content is fixed and does not change	Content changes based on user input/data
+Example: Portfolio site	Example: Facebook profile or blog
+Faster, easier to host	More resource-intensive
+Built with just HTML, CSS	Requires server-side code (PHP, JS)
+Static sites are simpler and faster, while dynamic sites respond to user input and real-time data.​
+
+9. Five Web Browsers and Rendering Engines
+Five popular browsers:
+
+Google Chrome (Blink engine)
+
+Mozilla Firefox (Gecko engine)
+
+Safari (WebKit engine)
+
+Microsoft Edge (Blink engine)
+
+Opera (Blink engine)
+
+Rendering engines differ in their approach to parsing HTML, CSS, and JavaScript, which can affect speed, style, and compatibility.​
+
+10. Basic Web Architecture Flow Diagram
+text
+[Client (Browser)]
+        |
+      HTTP Request
+        |
+     [Web Server]
+        |
+   [APIs/Logic Layer]
+        |
+   [Database Server]
+Users interact with the client.
+
+Requests go to the server, processed via APIs.
+
+The logic layer interacts with the database to retrieve/store data.
